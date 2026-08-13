@@ -1,0 +1,32 @@
+# Environment variables / secrets
+.env
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Local database artifacts or runtime data
+*.db
+*.sqlite
+data/*
+!data/.gitkeep
